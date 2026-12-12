@@ -1,0 +1,5 @@
+dist/
+# early prototypes, replaced by src/
+screenshot-board.html
+ScreenshotBoard.ps1
+ScreenshotBoard.cmd
